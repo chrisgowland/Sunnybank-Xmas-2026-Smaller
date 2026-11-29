@@ -317,6 +317,26 @@ footer{background:#0a0a0a;color:var(--muted);text-align:center;padding:1.2rem;fo
 /* Bring tab */
 .bring-who { color:var(--gold); font-size:.78rem; }
 .bring-card { border-left:4px solid var(--red); border-radius:0 6px 6px 0; }
+/* FINE DINING MENUS */
+.menu-card{background:linear-gradient(135deg,#fffdf6,var(--cream));border:1px solid var(--border);border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);border-radius:4px;padding:2rem 1.5rem;margin:.6rem auto;max-width:560px;text-align:center;}
+.menu-date{font-family:"Lato",sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;}
+.menu-title{font-family:"Playfair Display",serif;font-style:italic;font-size:1.6rem;color:var(--red);line-height:1.25;}
+.menu-sub{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.05rem;color:var(--muted);margin-top:.2rem;}
+.menu-sub::after{content:"✦";display:block;color:var(--gold);font-size:.7rem;margin-top:.8rem;}
+.menu-course{font-family:"Lato",sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin:1.4rem 0 .35rem;}
+.menu-dish{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;color:var(--ink);letter-spacing:.02em;}
+.menu-alt{font-family:"Cormorant Garamond",serif;font-size:1.05rem;color:var(--ink);margin-top:.3rem;}
+.menu-alt em{display:block;font-size:.95rem;color:var(--muted);}
+.menu-note{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1rem;color:var(--muted);margin-top:.15rem;}
+.drinks-box{background:linear-gradient(135deg,#6b0f0f,#1e3d1e 50%,#1a0f00);border:2px solid var(--gold-lt);border-radius:8px;padding:2rem 1.5rem;margin:2rem auto 0;max-width:560px;text-align:center;color:#ffe8cc;}
+.drinks-kicker{font-family:"Lato",sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-lt);opacity:.8;}
+.drinks-title{font-family:"Playfair Display",serif;font-style:italic;font-size:1.6rem;color:var(--gold-lt);margin-top:.3rem;}
+.drinks-sub{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.05rem;opacity:.85;}
+.drinks-section{font-family:"Lato",sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-lt);margin:1.4rem 0 .4rem;}
+.drinks-section::before,.drinks-section::after{content:" ✦ ";font-size:.55rem;}
+.drinks-item{font-family:"Cormorant Garamond",serif;font-size:1.15rem;font-weight:600;margin:.25rem 0;}
+.drinks-item em{display:block;font-weight:400;font-size:.95rem;opacity:.8;}
+@media(max-width:700px){.menu-card,.drinks-box{padding:1.5rem 1rem;}.menu-title,.drinks-title{font-size:1.35rem;}}
 </style>
 </head>
 <body>
@@ -489,22 +509,106 @@ footer{background:#0a0a0a;color:var(--muted);text-align:center;padding:1.2rem;fo
             🎄🦃🎅🍾🕯🎁🌟🍷🎶🍰🎄
           </div>
           <div style="font-family:'UnifrakturMaguntia',serif;font-size:clamp(3rem,10vw,6rem);color:var(--red);text-shadow:3px 3px 0 var(--gold),6px 6px 0 rgba(122,21,21,.2);line-height:1.1;margin-bottom:.5rem;">
-            Coming Soon
+            Les Menus
           </div>
           <div style="font-family:'Playfair Display',serif;font-size:clamp(1rem,3vw,1.6rem);color:var(--gold);font-style:italic;letter-spacing:.08em;margin-bottom:1.5rem;">
-            The menus are being lovingly curated…
+            Quatre festins, lovingly curated…
           </div>
           <div style="font-size:2.5rem;letter-spacing:.15em;margin-bottom:1.5rem;animation:sway 2s ease-in-out infinite alternate;">
             ⭐🍾🎅🤶🧧🎁🌟🦌🍗🍮⭐
           </div>
           <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--muted);font-style:italic;max-width:480px;margin:0 auto 2rem;">
-            Rest assured, there will be feasting of truly heroic proportions.<br>Cheese. Pudding. Possibly a second pudding.
+            Feasting of truly heroic proportions.<br>Cheese. Pudding. Possibly a second pudding.
           </p>
           <div style="font-size:2rem;letter-spacing:.2em;animation:twinkle 2s ease-in-out infinite alternate-reverse;">
             🎄✨🎄✨🎄✨🎄✨🎄✨🎄
           </div>
         </div>
-        
+
+        <div class="menu-card">
+          <div class="menu-date">Wednesday 23rd December</div>
+          <div class="menu-title">Le Dîner de la Veille de la Veille</div>
+          <div class="menu-sub">Trois services · hosted by Chef Louis</div>
+          <div class="menu-course">Entrée</div>
+          <div class="menu-dish">À confirmer par le Chef</div>
+          <div class="menu-course">Plat Principal</div>
+          <div class="menu-dish">Steak · Orzo · Tomato · Cheese</div>
+          <div class="menu-alt"><em>Végétarien Exceptionnel</em> Aubergine · Orzo · Tomato · Cheese</div>
+          <div class="menu-course">Dessert</div>
+          <div class="menu-dish">Pâtisserie Exceptionnelle</div>
+          <div class="menu-note">Une création secrète du Chef</div>
+        </div>
+
+        <div class="festive-divider">· · · ❅ · · ·</div>
+
+        <div class="menu-card">
+          <div class="menu-date">Thursday 24th December</div>
+          <div class="menu-title">Les Poissons de Noël</div>
+          <div class="menu-sub">Christmas Eve · The Christmas Fishes</div>
+          <div class="menu-course">Entrée</div>
+          <div class="menu-dish">Crab · Prawn · Garlic · Chilli · Butter</div>
+          <div class="menu-alt"><em>Végétarien Exceptionnel</em> Halloumi · Garlic · Chilli · Butter</div>
+          <div class="menu-course">Plat Principal</div>
+          <div class="menu-dish">Salmon · Miso · Hasselback · Broccoli · Pak Choi</div>
+          <div class="menu-alt"><em>Végétarien Exceptionnel</em> Asparagus Tart · Hasselback · Broccoli · Pak Choi</div>
+          <div class="menu-course">Dessert</div>
+          <div class="menu-dish">Trifelmisù</div>
+          <div class="menu-note">Coffee · Mascarpone · Custard · Sponge</div>
+        </div>
+
+        <div class="festive-divider">· · · ❅ · · ·</div>
+
+        <div class="menu-card">
+          <div class="menu-date">Friday 25th December</div>
+          <div class="menu-title">Le Festin de Noël</div>
+          <div class="menu-sub">Christmas Day</div>
+          <div class="menu-course">Entrée</div>
+          <div class="menu-dish">Tomato · Mozzarella · Basil</div>
+          <div class="menu-course">Plat Principal</div>
+          <div class="menu-alt"><em>Le Dîner des Gagnants</em> Goose · or · Nut Roast</div>
+          <div class="menu-alt"><em>Le Dîner des Perdants</em> Turkey</div>
+          <div class="menu-alt"><em>For the table</em> Roast Potato · Sprout · Carrot · Parsnip</div>
+          <div class="menu-course">Dessert</div>
+          <div class="menu-dish">Christmas Pudding · or · Chocolate Pudding</div>
+          <div class="menu-note">Selon votre désir</div>
+        </div>
+
+        <div class="festive-divider">· · · ❅ · · ·</div>
+
+        <div class="menu-card">
+          <div class="menu-date">Saturday 26th December</div>
+          <div class="menu-title">Le Lendemain</div>
+          <div class="menu-sub">Boxing Day</div>
+          <div class="menu-course">Entrée</div>
+          <div class="menu-dish">Rien</div>
+          <div class="menu-note">Vous êtes des cochons gourmands. Give it a rest.</div>
+          <div class="menu-course">Plat Principal</div>
+          <div class="menu-dish">Beef · or · Vegetarian Wellington</div>
+          <div class="menu-alt"><em>For the more sophisticated diner</em> Spam · From a Tin</div>
+          <div class="menu-alt"><em>For the table</em> Potato · Carrot · Sprout · Pea</div>
+          <div class="menu-course">Dessert</div>
+          <div class="menu-dish">Chocolate · Chilli</div>
+          <div class="menu-note">Une bombe de saveurs</div>
+        </div>
+
+        <div class="drinks-box">
+          <div class="drinks-title">La Carte des Boissons</div>
+          <div class="drinks-sub">Served throughout the festivities</div>
+          <div class="drinks-section">Bières</div>
+          <div class="drinks-item">Gamma Ray</div>
+          <div class="drinks-item">Yorkshire Ales</div>
+          <div class="drinks-item">Lager <em>for Louis the Lout</em></div>
+          <div class="drinks-section">Vins</div>
+          <div class="drinks-item">Red · White</div>
+          <div class="drinks-item">Champagne</div>
+          <div class="drinks-item">Madeira</div>
+          <div class="drinks-section">Les Cocktails de Tris</div>
+          <div class="drinks-item">Negroni <em>Gin · Campari · Vermouth</em></div>
+          <div class="drinks-item">Spiced Rum &amp; Ginger <em>Spiced Rum · Ginger · Lime</em></div>
+          <div class="drinks-item">Poinsettia <em>Cranberry · Cointreau · Champagne</em></div>
+          <div class="drinks-item">Champagne Cocktail <em>Champagne · Sugar · Bitters · Cognac</em></div>
+          <div class="drinks-item">Espresso Martini <em>Vodka · Espresso · Coffee Liqueur</em></div>
+        </div>
       </div>
 
       <!-- ROOMS TAB -->
